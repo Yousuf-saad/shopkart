@@ -1,0 +1,117 @@
+# =========================================
+# Python Compiled / Cache Files
+# =========================================
+_pycache_/
+*.py[cod]
+*$py.class
+
+# =========================================
+# Distribution / Packaging
+# =========================================
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+bin/
+var/
+*.manifest
+*.spec
+pip-wheel-metadata/
+
+# =========================================
+# Virtual Environment
+# (Ignore venv or env directories)
+# =========================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================================
+# Django Specific
+# =========================================
+*.log             # Log files
+*.pot             # Translation template files
+*.pyc             # Compiled python files
+*.sqlite3         # SQLite database file
+db.sqlite3        # Default Django DB
+media/            # User-uploaded files
+staticfiles/      # Collected static files
+static/           # Static assets (generated)
+local_settings.py # Local Django settings
+
+# =========================================
+# Unit Test / Coverage Reports
+# =========================================
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.log
+.hypothesis/
+.pytest_cache/
+
+# =========================================
+# Jupyter Notebook
+# =========================================
+.ipynb_checkpoints
+
+# =========================================
+# IDE / Editor Directories and Files
+# =========================================
+.vscode/          # VS Code
+.idea/            # PyCharm / IntelliJ
+*.sublime-project
+*.sublime-workspace
+
+# =========================================
+# OS Generated Files
+# =========================================
+.DS_Store         # macOS
+Thumbs.db         # Windows
+
+# =========================================
+# Type Checker / Lint Tools
+# =========================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# =========================================
+# Environment Variables Files
+# =========================================
+*.env
+.env.local
+.env.*.local
+
+# =========================================
+# Backup / Temporary Files
+# =========================================
+*.bak
+*.swp
+*.tmp
+*~
+
+# =========================================
+# If using Docker
+# =========================================
+docker-compose.override.yml
+.docker/
+*.pid
+
+# =========================================
+# If using Node.js (for frontend in Django project)
+# =========================================
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
